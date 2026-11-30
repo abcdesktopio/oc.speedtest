@@ -8,4 +8,3 @@ Just a update/upgrade from the `librespeed/speedtest` to fix potential security 
 FROM ghcr.io/librespeed/speedtest:latest-alpine
 RUN apk update --no-cache && apk upgrade --no-cache
 ```
-
